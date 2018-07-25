@@ -1,5 +1,5 @@
 # RareResources
-##Deutsch
+## Deutsch
 Man kann damit selbst seltene Ressourcen herstellen. ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=41))
 * Steinmetz aus 9 Steinen > 1 Eisenerz
 * Schmelze aus 9 Pilzstamm > 1 Kohle
@@ -12,7 +12,7 @@ Man kann damit selbst seltene Ressourcen herstellen. ([nach Chris1231 Anleitung]
 Kleiner Zusatz:
 * beim Hochofen kam an der Seite immer ein Eisen-Barren heraus. Hier wurde bei der Kohleherstellung ein Kohlestück und bei der Eisenerzherstellung ein Eisenerzstück eingefügt.
 
-##English
+## English
 You can produce rare resources.
 * Stonemason: 9 Stone > 1 Iron Ore
 * Smeltery: 9 Fungus stem > 1 Coal
